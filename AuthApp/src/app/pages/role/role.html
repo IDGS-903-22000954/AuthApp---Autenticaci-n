@@ -1,0 +1,55 @@
+<div class="md:mx-40 my-10 rounded-md p-3">
+    <h1 class="text-2xl font-semibold">Administración de Roles</h1>
+    <hr class="my-3">
+    <div class="flex">
+        <div class="w-1/2 gap-2">
+            <div class="w-full">
+                <app-role-form [errorMessage]="errorMessage" [role]="role" (addRole)="createRole($event)" />
+            </div>
+            <h1 class="font-medium">Asignar Rol al Usuario</h1>
+            <div class="rounded-md mt-5 p-5 ">
+                <div class="flex">
+                    <div class="pr-5 my-3">
+                        <div class="flex gap-5">
+                            <mat-form-field class="mt-3">
+                                <mat-label>Usuario</mat-label>
+                                <mat-select [(value)]="selectedUser">
+                                    @for (user of users$ | async; track user.id) {
+                                    <mat-option [value]="user.id">
+                                        {{user.fullName}}
+                                    </mat-option>
+                                    }
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+                    </div>
+                    <div class="pr-5 my-3">
+                        <div class="flex gap-5">
+                            <mat-form-field class="mt-3">
+                                <mat-label>Rol</mat-label>
+                                <mat-select [(value)]="selectedRole">
+                                    @for (role of roles$ | async; track role.id) {
+                                    <mat-option [value]="role.id">
+                                        {{role.name}}
+                                    </mat-option>
+                                    }
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+                    </div>
+
+                </div>
+                <button [disabled]="!selectedUser || !selectedRole"
+                    class="bg-purple-600 disabled:bg-blue-300 text-white rounded-md px-4 py-2" (click)="assignRole()">
+                    Asignar
+                </button>
+            </div>
+
+        </div>
+
+        <div class="w-1/2 shadow-md">
+            <app-role-list [roles]="roles$ | async" (deleteRole)="deleteRole($event)" />
+        </div>
+    </div>
+
+</div>

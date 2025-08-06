@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\dtos\\userdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\userdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|c:\\users\\alejandro\\source\\repos\\authapi\\authapi\\migrations\\20250711023931_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133914D4-E935-4AA0-8F5E-B962A32A73FD}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\migrations\\20250711023931_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Program.cs",
+              "RelativeToolTip": "AuthAPI\\Program.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:18:43.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\appsettings.json",
+              "RelativeToolTip": "AuthAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-11T02:24:16.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AuthAPI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAcwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T14:25:47.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "AuthAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowEAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:13:11.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Models\\AppUser.cs",
+              "RelativeToolTip": "AuthAPI\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:12:57.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T16:56:17.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AuthAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:14:49.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:50:44.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:09:13.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\UserDetailDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\UserDetailDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\UserDetailDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\UserDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T14:55:50.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:46:21.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:16:11.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoleAssignDto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:22:33.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AuthAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AuthAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-11T02:43:56.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250711023931_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250711023931_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Migrations\\20250711023931_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250711023931_InitialCreate.cs",
+              "RelativeToolTip": "AuthAPI\\Migrations\\20250711023931_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:39:31.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\AuthAPI.csproj",
+              "RelativeDocumentMoniker": "AuthAPI\\AuthAPI.csproj",
+              "ToolTip": "C:\\Users\\Alejandro\\source\\repos\\AuthAPI\\AuthAPI\\AuthAPI.csproj",
+              "RelativeToolTip": "AuthAPI\\AuthAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-11T02:45:22.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
